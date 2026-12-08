@@ -4,7 +4,7 @@ Desenvolvedor Front-end com foco em Angular, TypeScript e JavaScript, apaixonado
 
 🎓 Tecnólogo em Sistemas para Internet.
 
-🚀 Atualmente busco oportunidades como Desenvolvedor Front-end ou Full Stack Júnior.
+🚀 Atualmente busco oportunidades como Desenvolvedor Front-end.
 
 
 ## ⭐ Projetos em Destaque
@@ -42,7 +42,7 @@ SPA desenvolvida com Angular para apresentação institucional com envio de emai
 
 ## 📌 Sobre mim
 
-- Experiência anterior como Desenvolvedor de Software Trainee.
+- Experiência anterior como Assistente, atuando com Automation Anywhere, SQL e MySQL, Node.js.
 - Desenvolvimento de aplicações SPA utilizando Angular.
 - Conhecimento em integração com APIs REST.
 - Familiaridade com metodologias ágeis.
