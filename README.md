@@ -2,7 +2,7 @@
 
 Desenvolvedor Front-end com foco em Angular, TypeScript e JavaScript, apaixonado por criar aplicações web modernas, responsivas e escaláveis.
 
-🎓 Tecnólogo em Sistemas para Internet.
+🎓 Formado em Sistemas para Internet.
 
 🚀 Atualmente busco oportunidades como Desenvolvedor Front-end.
 
